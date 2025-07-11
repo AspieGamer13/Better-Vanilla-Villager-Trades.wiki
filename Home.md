@@ -1,7 +1,7 @@
 Welcome to the Better-Vanilla-Villager-Trades wiki!
 
 Trades:\
-Armorer\
+[Armorer](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Armorer)\
 Butcher\
 Cartographer\
 Cleric\
