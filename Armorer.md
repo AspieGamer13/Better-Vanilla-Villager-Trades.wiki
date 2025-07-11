@@ -1,1 +1,57 @@
-Coming Soon™
+## Novice
+<sub> Choose 2 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|15 |Coal | | | → |1 |Emerald |
+|5 |Emerald | | | → |1 |Shield  |
+
+## Apprentice
+<sub> Choose 2 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|5 |Iron Ingot | | | → |1 |Emerald |
+|36 |Emerald | | | → |1 |Bell |
+
+## Journeyman
+<sub> Choose 1 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|26 |Flint | | | → |1 |Emerald |
+
+<sub> Choose 1 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|1 |Emerald | | | → |1 |Chainmail Helmet |
+|4 |Emerald | | | → |1 |Chainmail Chestplate |
+|3 |Emerald | | | → |1 |Chainmail Leggings |
+|1 |Emerald | | | → |1 |Chainmail Boots |
+
+## Expert
+<sub> Choose 1 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|1 |Lava Bucket | | | → |1 |Emerald |
+
+<sub> Choose 1 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|5 |Emerald | | | → |1 |Iron Helmet |
+|9 |Emerald | | | → |1 |Iron Chestplate |
+|7 |Emerald | | | → |1 |Iron Leggings |
+|4 |Emerald | | | → |1 |Iron Boots |
+
+## Master
+<sub> Choose 1 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|1 |Iron Block | | | → |4 |Emerald |
+
+<sub> Choose 1 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|13-27 |Emerald |2 |Diamond | → |1 |Enchanted Diamond Helmet¹ |
+|21-35 |Emerald |4 |Diamond | → |1 |Enchanted Diamond Chestplate¹ |
+|19-33 |Emerald |3 |Diamond | → |1 |Enchanted Diamond Leggings¹ |
+|13-27 |Emerald |2 |Diamond | → |1 |Enchanted Diamond Boots¹ |
+
+¹Enchantment Level is 5-19
