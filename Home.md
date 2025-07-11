@@ -2,17 +2,17 @@ Welcome to the Better-Vanilla-Villager-Trades wiki!
 
 Trades:\
 [Armorer](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Armorer)\
-Butcher\
-Cartographer\
-Cleric\
-Farmer\
-Fisherman\
-Fletcher\
-Leatherworker\
-Librarian\
-Mason\
-Shepherd\
-Toolsmith\
-Weaponsmith
+[Butcher](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Butcher)\
+[Cartographer](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Cartographer)\
+[Cleric](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Cleric)\
+[Farmer](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Farmer)\
+[Fisherman](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Fisherman)\
+[Fletcher](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Fletcher)\
+[Leatherworker](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Leatherworker)\
+[Librarian](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Librarian)\
+[Mason](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Mason)\
+[Shepherd](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Shepherd)\
+[Toolsmith](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Toolsmith)\
+[Weaponsmith](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Weaponsmith)
 
 (Pages coming "soon™")
