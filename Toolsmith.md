@@ -12,6 +12,8 @@
 |1 |Emerald | | | → |1 |Stone Shovel |
 |1 |Emerald | | | → |1 |Stone Pickaxe |
 
+<sup> 1.21.8 Copper Tools planned to replace Stone tools </sup>
+
 ## Apprentice
 <sub> Choose 2 </sub>
 |CostA |ItemA |CostB |ItemB | |QtyR |Result |
