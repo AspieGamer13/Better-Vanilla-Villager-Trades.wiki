@@ -54,4 +54,4 @@
 |19-33 |Emerald |3 |Diamond | → |1 |Enchanted Diamond Leggings¹ |
 |13-27 |Emerald |2 |Diamond | → |1 |Enchanted Diamond Boots¹ |
 
-¹Enchantment Level is 5-19
+<sub> ¹Enchantment Level is 5-19 </sub>
