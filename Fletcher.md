@@ -44,3 +44,5 @@
 |2 |Emerald |5 |Arrow | → |5 |Tipped Arrow² |
 
 <sub> ¹Enchantment Level is 5-19 </sub>
+
+<sub> ²Any Potion Effect that can be brewed </sub>
