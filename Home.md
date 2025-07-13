@@ -14,5 +14,3 @@ Trades:\
 [Shepherd](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Shepherd)\
 [Toolsmith](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Toolsmith)\
 [Weaponsmith](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Weaponsmith)
-
-(Pages coming "soon™")
