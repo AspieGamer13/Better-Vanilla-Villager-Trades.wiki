@@ -5,7 +5,7 @@
 |15 |Coal | | | → |1 |Emerald |
 |5 |Emerald | | | → |1 |Shield |
 
-<sup> 1.21.8 Copper Armor planned w/ Shield option + guaranteed Coal trade </sup>
+<sup> 1.21.9 Copper Armor planned w/ Shield option + guaranteed Coal trade </sup>
 
 ## Apprentice
 <sub> Choose 2 </sub>
