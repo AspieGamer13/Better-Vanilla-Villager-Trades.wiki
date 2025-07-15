@@ -10,7 +10,7 @@
 |1 |Emerald | | | → |1 |Stone Axe |
 |1 |Emerald | | | → |1 |Stone Sword |
 
-<sup> 1.21.8 Copper weapons planned to replace Stone weapons </sup>
+<sup> 1.21.9 Copper weapons planned to replace Stone weapons </sup>
 
 ## Apprentice
 <sub> Choose 2 </sub>
