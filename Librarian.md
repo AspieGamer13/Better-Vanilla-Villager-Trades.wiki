@@ -38,7 +38,7 @@
 <sub> Choose 1 </sub>
 |CostA |ItemA |CostB |ItemB | |QtyR |Result |
 |:--|:--|:--|:--|:-:|:--|:--|
-|1 |Written Book | | | → |1 |Emerald³ |
+|1 |Book & Quill | | | → |1 |Emerald³ |
 |5 |Emerald | | | → |1 |Clock³ |
 |4 |Emerald | | | → |1 |Compass³ |
 
