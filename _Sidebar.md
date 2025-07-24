@@ -12,3 +12,6 @@
  - [[Shepherd]]
  - [[Toolsmith]]
  - [[Weaponsmith]]
+
+Changelog
+ - [[v1.0.0]]
