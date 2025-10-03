@@ -1,11 +1,32 @@
 ## Novice
+
+<details>
+<summary>1.0.0</summary>
+
 <sub> Choose 2 </sub>
 |CostA |ItemA |CostB |ItemB | |QtyR |Result |
 |:--|:--|:--|:--|:-:|:--|:--|
 |15 |Coal | | | → |1 |Emerald |
 |5 |Emerald | | | → |1 |Shield |
+</details>
 
-<sup> 1.21.9 Copper Armor planned w/ Shield option + guaranteed Coal trade </sup>
+<details>
+<summary>1.1.0</summary>
+
+<sub> Choose 1 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|15 |Coal | | | → |1 |Emerald |
+
+<sub> Choose 1 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|5 |Emerald | | | → |1 |Shield |
+|1 |Emerald | | | → |1 |Copper Helmet |
+|2 |Emerald | | | → |1 |Copper Chestplate |
+|2 |Emerald | | | → |1 |Copper Leggings |
+|1 |Emerald | | | → |1 |Copper Boots |
+</details>
 
 ## Apprentice
 <sub> Choose 2 </sub>
@@ -20,6 +41,9 @@
 |:--|:--|:--|:--|:-:|:--|:--|
 |26 |Flint | | | → |1 |Emerald |
 
+<details>
+<summary>1.0.0</summary>
+
 <sub> Choose 1 </sub>
 |CostA |ItemA |CostB |ItemB | |QtyR |Result |
 |:--|:--|:--|:--|:-:|:--|:--|
@@ -27,6 +51,19 @@
 |4 |Emerald | | | → |1 |Chainmail Chestplate |
 |3 |Emerald | | | → |1 |Chainmail Leggings |
 |1 |Emerald | | | → |1 |Chainmail Boots |
+</details>
+
+<details>
+<summary>1.1.0</summary>
+
+<sub> Choose 1 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|2 |Emerald | | | → |1 |Chainmail Helmet |
+|5 |Emerald | | | → |1 |Chainmail Chestplate |
+|4 |Emerald | | | → |1 |Chainmail Leggings |
+|2 |Emerald | | | → |1 |Chainmail Boots |
+</details>
 
 ## Expert
 <sub> Choose 1 </sub>
