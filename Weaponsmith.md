@@ -4,13 +4,25 @@
 |:--|:--|:--|:--|:-:|:--|:--|
 |15 |Coal | | | → |1 |Emerald |
 
+<details>
+<summary>1.0.0</summary>
+
 <sub> Choose 1 </sub>
 |CostA |ItemA |CostB |ItemB | |QtyR |Result |
 |:--|:--|:--|:--|:-:|:--|:--|
 |1 |Emerald | | | → |1 |Stone Axe |
 |1 |Emerald | | | → |1 |Stone Sword |
+</details>
 
-<sup> 1.21.9 Copper weapons planned to replace Stone weapons </sup>
+<details>
+<summary>1.1.0</summary>
+
+<sub> Choose 1 </sub>
+|CostA |ItemA |CostB |ItemB | |QtyR |Result |
+|:--|:--|:--|:--|:-:|:--|:--|
+|1 |Emerald | | | → |1 |Copper Axe |
+|1 |Emerald | | | → |1 |Copper Sword |
+</details>
 
 ## Apprentice
 <sub> Choose 2 </sub>
