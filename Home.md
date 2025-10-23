@@ -16,5 +16,5 @@ Trades:\
 [Weaponsmith](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/Weaponsmith)
 
 Changelog:\
-[v 1.0.0](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/v1.0.0)
+[v 1.0.0](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/v1.0.0)\
 [v 1.1.0](https://github.com/AspieGamer13/Better-Vanilla-Villager-Trades/wiki/v1.1.0)
