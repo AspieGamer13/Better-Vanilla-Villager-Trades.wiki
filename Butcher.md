@@ -31,9 +31,9 @@
 <sub> Choose 2 </sub>
 |CostA |ItemA |CostB |ItemB | |QtyR |Result |
 |:--|:--|:--|:--|:-:|:--|:--|
-|1 |Emerald | | | → |1 |Rabbit Foot |
-|1 |Emerald | | | → |1 |Rabbit Hide |
-|1 |Emerald | | | → |1 |Leather |
+|22 |Emerald | | | → |1 |Rabbit Foot |
+|10 |Emerald | | | → |1 |Rabbit Hide |
+|16 |Emerald | | | → |1 |Leather |
 
 ## Master
 <sub> Choose 2 </sub>
