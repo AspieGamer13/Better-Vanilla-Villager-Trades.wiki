@@ -18,7 +18,7 @@
 </details>
 
 <details>
-<summary>1.1.0</summary>
+<summary>1.1.0+</summary>
 
 <sub> Choose 1 </sub>
 |CostA |ItemA |CostB |ItemB | |QtyR |Result |
