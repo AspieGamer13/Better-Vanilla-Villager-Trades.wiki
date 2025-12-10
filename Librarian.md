@@ -64,6 +64,10 @@
 |V |17-64 |
 
 <sub> ²Enchanted Books based on villager level when unlocked </sub>
+
+<details>
+<summary>1.0.0-1.1.0</summary>
+
 |Novice |Apprentice |Journeyman |Expert |Master |
 |:--|:--|:--|:--|:--|
 |Efficiency I |Efficiency II |Efficiency III |Fortune III |Efficiency IV-V |
@@ -90,5 +94,38 @@
 |Piercing I |Looting I |Riptide II | | |
 |Quick Charge I |Loyalty I |Loyalty II | | |
 |*~4.35% Chance* |*~4.35% Chance* |*~4.35% Chance* |*~5.00% Chance* |*~5.26% Chance* |
+</details>
+
+<details>
+<summary>1.2.0</summary>
+
+|Novice |Apprentice |Journeyman |Expert |Master |
+|:--|:--|:--|:--|:--|
+|Efficiency I |Efficiency II |Efficiency III |Fortune III |Efficiency IV-V |
+|Luck of the Sea I |Luck of the Sea II |Protection III |Luck of the Sea III |Sharpness IV-V |
+|Lure I |Lure II |Fire Protection III |Lure III |Smite IV-V |
+|Protection I |Protection II |Blast Protection III |Thorns III |Bane of Arthropods IV-V |
+|Fire Protection I |Fire Protection II |Projectile Protection III |Respiration III |Impaling IV-V |
+|Blast Protection I |Blast Protection II |Feather Falling III |Depth Strider III |Density IV-V |
+|Projectile Protection I |Projectile Protection II |Sharpness III |Sweeping Edge III |Power IV-V |
+|Thorns I |Feather Falling II |Smite III |Looting III |Protection IV |
+|Respiration I |Sharpness II |Bane of Arthropods III |Lunge III |Fire Protection IV |
+|Feather Falling I |Smite II |Impaling III |Riptide III |Blast Protection IV |
+|Sharpness I |Bane of Arthropods II |Breach III |Loyalty III |Projectile Protection IV |
+|Smite I |Lunge II |Density III |Quick Charge III |Feather Falling IV |
+|Bane of Arthropods I |Impaling II |Power III |Knockback II |Breach IV |
+|Knockback I |Breach II |Piercing III |Fire Aspect II |Piercing IV |
+|Fire Aspect I |Density II |Unbreaking II |Punch II |Unbreaking III |
+|Lunge I |Power II |Fortune II |Silk Touch |Frost Walker I-II |
+|Impaling I |Piercing II |Thorns II |Aqua Affinity |Mending |
+|Breach I |Quick Charge II |Respiration II |Channelilng |Curse of Binding |
+|Density I |Unbreaking I |Depth Strider II |Flame |Curse of Vanishing |
+|Riptide I |Fortune I |Sweeping Edge II |Infinity | |
+|Power I |Depth Strider I |Looting II |Multishot | |
+|Punch I |Sweeping Edge I |Riptide II | | |
+|Piercing I |Looting I |Loyalty II | | |
+|Quick Charge I |Loyalty I | | |
+|*~4.17% Chance* |*~4.17% Chance* |*~4.35% Chance* |*~4.76% Chance* |*~5.26% Chance* |
+</details>
 
 <sub> ³Written Book: 20% chance, Clock & Compass: 40% chance each</sub>
