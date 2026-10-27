@@ -1,3 +1,5 @@
+Trades available in all versions of the datapack
+
 ## Novice
 <sub> Choose 2 </sub>
 |CostA |ItemA |CostB |ItemB | |QtyR |Result |
