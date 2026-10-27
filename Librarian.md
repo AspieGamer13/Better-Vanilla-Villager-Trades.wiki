@@ -1,3 +1,6 @@
+Basic trades available in all versions of the datapack\
+Expand the table at the bottom of the page for version specific changes
+
 ## Novice
 <sub> Choose 1 </sub>
 |CostA |ItemA |CostB |ItemB | |QtyR |Result |
@@ -66,7 +69,7 @@
 <sub> ²Enchanted Books based on villager level when unlocked </sub>
 
 <details>
-<summary>1.0.0-1.1.0</summary>
+<summary><u>1.0.0</u> (1.21.5 - 1.21.8)<br>▸<u>1.1.0</u> (1.21.9 - 1.21.10)</summary>
 
 |Novice |Apprentice |Journeyman |Expert |Master |
 |:--|:--|:--|:--|:--|
@@ -97,7 +100,7 @@
 </details>
 
 <details>
-<summary>1.2.0</summary>
+<summary><u>1.2.0 (1.21.11)</u></summary>
 
 |Novice |Apprentice |Journeyman |Expert |Master |
 |:--|:--|:--|:--|:--|
